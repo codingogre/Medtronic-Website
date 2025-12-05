@@ -1,0 +1,95 @@
+{
+  "title": "Medtronic Knowledge Search Sample Questions",
+  "description": "Sample questions for demonstrating the Medtronic Knowledge Search application",
+  "generatedDate": "2024-12-04",
+  "totalQuestions": 12,
+  "categories": [
+    {
+      "categoryId": "medical_devices",
+      "categoryName": "Medical Device Questions",
+      "description": "Questions about Medtronic medical devices and products",
+      "questions": [
+        {
+          "id": "device_001",
+          "question": "What are the key features and specifications of the latest cardiac pacemaker models?"
+        },
+        {
+          "id": "device_002",
+          "question": "How do insulin pump systems work and what are the recommended settings for Type 1 diabetes patients?"
+        },
+        {
+          "id": "device_003",
+          "question": "What are the indications and contraindications for spinal cord stimulation devices?"
+        }
+      ]
+    },
+    {
+      "categoryId": "clinical_research",
+      "categoryName": "Clinical Research Questions",
+      "description": "Questions about clinical studies and research findings",
+      "questions": [
+        {
+          "id": "clinical_001",
+          "question": "What clinical trial data supports the efficacy of deep brain stimulation for Parkinson's disease?"
+        },
+        {
+          "id": "clinical_002",
+          "question": "What are the long-term outcomes reported for patients with implantable cardioverter defibrillators?"
+        },
+        {
+          "id": "clinical_003",
+          "question": "How do clinical studies compare minimally invasive surgical approaches to traditional methods?"
+        }
+      ]
+    },
+    {
+      "categoryId": "regulatory_compliance",
+      "categoryName": "Regulatory Compliance Questions",
+      "description": "Questions about FDA regulations and compliance requirements",
+      "questions": [
+        {
+          "id": "regulatory_001",
+          "question": "What are the FDA requirements for pre-market approval of Class III medical devices?"
+        },
+        {
+          "id": "regulatory_002",
+          "question": "How do post-market surveillance requirements differ between FDA and CE marking?"
+        },
+        {
+          "id": "regulatory_003",
+          "question": "What documentation is required for a 510(k) submission for medical devices?"
+        }
+      ]
+    },
+    {
+      "categoryId": "patient_care",
+      "categoryName": "Patient Care Questions",
+      "description": "Questions about patient treatment and care procedures",
+      "questions": [
+        {
+          "id": "patient_001",
+          "question": "What are the recommended follow-up protocols for patients with implanted cardiac devices?"
+        },
+        {
+          "id": "patient_002",
+          "question": "How should patients be educated about managing their continuous glucose monitoring systems?"
+        },
+        {
+          "id": "patient_003",
+          "question": "What are the troubleshooting steps for common issues with neurostimulation devices?"
+        }
+      ]
+    }
+  ],
+  "sourceDocuments": [
+    "Product documentation",
+    "Clinical study reports",
+    "Regulatory guidance documents",
+    "Patient care manuals"
+  ],
+  "metadata": {
+    "totalCategories": 4,
+    "questionGenerationMethod": "Sample questions for demonstration purposes",
+    "verificationNote": "Replace with actual questions based on your indexed documents"
+  }
+}
